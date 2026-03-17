@@ -1,6 +1,6 @@
 import javax.swing.JOptionPane;
 
-public class IMC {
+public class Principal {
     public static void main(String[] args) {         
         String ValorA = JOptionPane.showInputDialog("Qual o seu peso(kg)?");
         ValorA = ValorA.replace(",", ".");
